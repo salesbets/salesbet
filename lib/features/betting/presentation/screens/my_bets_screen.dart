@@ -4,6 +4,7 @@ import 'package:shimmer/shimmer.dart';
 import 'package:sales_bets/core/constants/app_constants.dart';
 import 'package:sales_bets/core/theme/app_colors.dart';
 import 'package:sales_bets/core/widgets/sb_app_bar.dart';
+import 'package:sales_bets/features/auth/presentation/providers/auth_provider.dart';
 import 'package:sales_bets/features/betting/presentation/providers/betting_provider.dart';
 import 'package:sales_bets/features/betting/presentation/widgets/bet_card.dart';
 
@@ -16,11 +17,27 @@ import 'package:sales_bets/features/betting/presentation/widgets/bet_card.dart';
 class MyBetsScreen extends ConsumerWidget {
   const MyBetsScreen({super.key});
 
-  // In production, this would come from an auth provider.
-  static const String _mockUserId = 'demo-user';
-
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    final userId = ref.watch(currentUserIdProvider);
+
+    // Guard: must be logged in to see bets
+    if (userId == null) {
+      return Scaffold(
+        backgroundColor: AppColors.background,
+        appBar: const SbAppBar(
+          title: 'My Bets',
+          showCredits: false,
+        ),
+        body: const Center(
+          child: Text(
+            'Please log in to view your bets',
+            style: TextStyle(color: AppColors.textPrimary, fontSize: 16),
+          ),
+        ),
+      );
+    }
+
     return DefaultTabController(
       length: 2,
       child: Scaffold(
@@ -67,8 +84,8 @@ class MyBetsScreen extends ConsumerWidget {
             Expanded(
               child: TabBarView(
                 children: [
-                  _ActiveBetsTab(userId: _mockUserId),
-                  _BetHistoryTab(userId: _mockUserId),
+                  _ActiveBetsTab(userId: userId),
+                  _BetHistoryTab(userId: userId),
                 ],
               ),
             ),

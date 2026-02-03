@@ -11,6 +11,7 @@ import 'package:sales_bets/features/betting/presentation/widgets/no_loss_indicat
 import 'package:sales_bets/features/events/presentation/providers/events_provider.dart';
 import 'package:sales_bets/features/events/presentation/widgets/event_participants_list.dart';
 import 'package:sales_bets/features/events/presentation/widgets/event_status_chip.dart';
+import 'package:sales_bets/features/wallet/presentation/providers/wallet_provider.dart';
 
 /// Screen for placing a bet on an event.
 ///
@@ -36,10 +37,6 @@ class PlaceBetScreen extends ConsumerStatefulWidget {
 }
 
 class _PlaceBetScreenState extends ConsumerState<PlaceBetScreen> {
-  // For demo purposes, using a mock balance.
-  // In production, this would come from a wallet provider.
-  static const int _mockBalance = 1000;
-
   @override
   void initState() {
     super.initState();
@@ -56,6 +53,7 @@ class _PlaceBetScreenState extends ConsumerState<PlaceBetScreen> {
   Widget build(BuildContext context) {
     final eventAsync = ref.watch(eventDetailProvider(widget.eventId));
     final placementState = ref.watch(betPlacementProvider);
+    final balance = ref.watch(walletBalanceProvider).value ?? 0;
 
     // Update the controller's event when the stream emits.
     ref.listen(eventDetailProvider(widget.eventId), (previous, next) {
@@ -138,11 +136,11 @@ class _PlaceBetScreenState extends ConsumerState<PlaceBetScreen> {
                     // Amount selector
                     BetAmountSelector(
                       amount: placementState.amount,
-                      maxAvailable: _mockBalance,
+                      maxAvailable: balance,
                       onAmountChanged: (amount) {
                         ref
                             .read(betPlacementProvider.notifier)
-                            .setAmount(amount, balance: _mockBalance);
+                            .setAmount(amount, balance: balance);
                       },
                     ),
                     const SizedBox(height: 20),
@@ -152,7 +150,7 @@ class _PlaceBetScreenState extends ConsumerState<PlaceBetScreen> {
                     const SizedBox(height: 16),
 
                     // Balance display
-                    _buildBalanceDisplay(),
+                    _buildBalanceDisplay(balance),
                     const SizedBox(height: 16),
 
                     // Error message
@@ -291,7 +289,7 @@ class _PlaceBetScreenState extends ConsumerState<PlaceBetScreen> {
     );
   }
 
-  Widget _buildBalanceDisplay() {
+  Widget _buildBalanceDisplay(int balance) {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
       decoration: BoxDecoration(
@@ -318,7 +316,7 @@ class _PlaceBetScreenState extends ConsumerState<PlaceBetScreen> {
               ),
               const SizedBox(width: 6),
               Text(
-                '$_mockBalance credits',
+                '$balance credits',
                 style: const TextStyle(
                   color: AppColors.textPrimary,
                   fontSize: 16,

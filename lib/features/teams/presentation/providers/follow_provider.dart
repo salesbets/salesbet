@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:sales_bets/features/auth/presentation/providers/auth_provider.dart';
 import 'package:sales_bets/features/teams/data/datasources/team_remote_datasource.dart';
 import 'package:sales_bets/features/teams/domain/repositories/team_repository.dart';
 import 'package:sales_bets/features/teams/presentation/providers/teams_provider.dart';
@@ -51,7 +52,15 @@ class FollowNotifier extends Notifier<FollowState> {
   FollowState build() {
     _repository = ref.watch(teamRepositoryProvider);
     _datasource = ref.watch(teamRemoteDatasourceProvider);
-    _userId = ref.watch(currentUserIdProvider);
+
+    // Get userId from auth provider, default to empty if not logged in
+    final userId = ref.watch(currentUserIdProvider);
+    if (userId == null || userId.isEmpty) {
+      // Not logged in - return empty state without subscribing
+      return const FollowState();
+    }
+    _userId = userId;
+
     _init();
     ref.onDispose(() { _subscription?.cancel(); });
     return const FollowState(isLoading: true);
@@ -117,16 +126,9 @@ class FollowNotifier extends Notifier<FollowState> {
 
 }
 
-/// Provides the [FollowNotifier] for the current user.
-///
-/// Requires [currentUserIdProvider] to be overridden with the
-/// authenticated user's ID higher in the provider tree.
-final currentUserIdProvider = Provider<String>((ref) {
-  throw UnimplementedError(
-    'currentUserIdProvider must be overridden with the authenticated user ID.',
-  );
-});
-
 /// Provides the follow state and actions for the current user.
+///
+/// Uses [currentUserIdProvider] from auth_provider.dart to get the
+/// authenticated user's ID.
 final followProvider =
     NotifierProvider<FollowNotifier, FollowState>(FollowNotifier.new);

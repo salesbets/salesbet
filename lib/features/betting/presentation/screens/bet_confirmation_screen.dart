@@ -5,9 +5,11 @@ import 'package:sales_bets/core/constants/app_constants.dart';
 import 'package:sales_bets/core/router/route_names.dart';
 import 'package:sales_bets/core/theme/app_colors.dart';
 import 'package:sales_bets/core/widgets/sb_app_bar.dart';
+import 'package:sales_bets/features/auth/presentation/providers/auth_provider.dart';
 import 'package:sales_bets/features/betting/presentation/providers/bet_placement_controller.dart';
 import 'package:sales_bets/features/betting/presentation/widgets/bet_slip_widget.dart';
 import 'package:sales_bets/features/betting/presentation/widgets/no_loss_indicator.dart';
+import 'package:sales_bets/features/wallet/presentation/providers/wallet_provider.dart';
 
 /// Confirmation screen shown before actually placing a bet.
 ///
@@ -25,14 +27,11 @@ class BetConfirmationScreen extends ConsumerWidget {
 
   final String eventId;
 
-  // In production, this would come from a wallet provider.
-  static const int _mockBalance = 1000;
-  // In production, this would come from an auth provider.
-  static const String _mockUserId = 'demo-user';
-
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final state = ref.watch(betPlacementProvider);
+    final userId = ref.watch(currentUserIdProvider);
+    final balance = ref.watch(walletBalanceProvider).value ?? 0;
 
     // Listen for successful placement to navigate to result.
     ref.listen<BetPlacementState>(betPlacementProvider, (previous, next) {
@@ -43,6 +42,24 @@ class BetConfirmationScreen extends ConsumerWidget {
         );
       }
     });
+
+    // Guard: must be logged in to confirm bet
+    if (userId == null) {
+      return Scaffold(
+        backgroundColor: AppColors.background,
+        appBar: const SbAppBar(
+          title: 'Confirm Bet',
+          showCredits: false,
+          showNotifications: false,
+        ),
+        body: const Center(
+          child: Text(
+            'Please log in to place a bet',
+            style: TextStyle(color: AppColors.textPrimary, fontSize: 16),
+          ),
+        ),
+      );
+    }
 
     return Scaffold(
       backgroundColor: AppColors.background,
@@ -140,8 +157,8 @@ class BetConfirmationScreen extends ConsumerWidget {
                         ? null
                         : () {
                             ref.read(betPlacementProvider.notifier).placeBet(
-                                  userId: _mockUserId,
-                                  currentBalance: _mockBalance,
+                                  userId: userId,
+                                  currentBalance: balance,
                                 );
                           },
                     style: ElevatedButton.styleFrom(

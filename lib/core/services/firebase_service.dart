@@ -34,11 +34,21 @@ class FirebaseService {
         options: DefaultFirebaseOptions.currentPlatform,
       );
 
-      // Google Sign-In v7 requires explicit initialization after Firebase.
-      await GoogleSignIn.instance.initialize();
-
       _initialized = true;
       AppLogger.info('Firebase initialised successfully.', tag: 'Firebase');
+
+      // Google Sign-In v7 requires explicit initialization after Firebase.
+      // This is optional - email/password auth will work without it.
+      try {
+        await GoogleSignIn.instance.initialize();
+        AppLogger.info('Google Sign-In initialised.', tag: 'Firebase');
+      } catch (e) {
+        AppLogger.warning(
+          'Google Sign-In not configured. Social login disabled.',
+          tag: 'Firebase',
+        );
+        // Continue - email/password auth still works
+      }
     } on FirebaseException catch (e, st) {
       AppLogger.error(
         'Firebase initialisation failed.',

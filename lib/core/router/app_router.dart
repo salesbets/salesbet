@@ -3,10 +3,30 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:sales_bets/core/router/auth_guard.dart';
 import 'package:sales_bets/core/router/route_names.dart';
+import 'package:sales_bets/core/theme/app_colors.dart';
 import 'package:sales_bets/features/auth/presentation/providers/auth_provider.dart';
 import 'package:sales_bets/features/auth/presentation/screens/forgot_password_screen.dart';
 import 'package:sales_bets/features/auth/presentation/screens/login_screen.dart';
 import 'package:sales_bets/features/auth/presentation/screens/register_screen.dart';
+import 'package:sales_bets/features/achievements/presentation/screens/achievements_screen.dart';
+import 'package:sales_bets/features/betting/presentation/screens/bet_confirmation_screen.dart';
+import 'package:sales_bets/features/betting/presentation/screens/bet_result_screen.dart';
+import 'package:sales_bets/features/betting/presentation/screens/my_bets_screen.dart';
+import 'package:sales_bets/features/betting/presentation/screens/place_bet_screen.dart';
+import 'package:sales_bets/features/events/presentation/screens/event_detail_screen.dart';
+import 'package:sales_bets/features/events/presentation/screens/events_list_screen.dart';
+import 'package:sales_bets/features/home/presentation/screens/home_screen.dart';
+import 'package:sales_bets/features/notifications/presentation/screens/notifications_screen.dart';
+import 'package:sales_bets/features/onboarding/presentation/screens/onboarding_screen.dart';
+import 'package:sales_bets/features/profile/presentation/screens/edit_profile_screen.dart';
+import 'package:sales_bets/features/profile/presentation/screens/profile_screen.dart';
+import 'package:sales_bets/features/streaming/presentation/screens/stream_viewer_screen.dart';
+import 'package:sales_bets/features/streaming/presentation/screens/streams_list_screen.dart';
+import 'package:sales_bets/features/teams/presentation/screens/athlete_detail_screen.dart';
+import 'package:sales_bets/features/teams/presentation/screens/leaderboard_screen.dart';
+import 'package:sales_bets/features/teams/presentation/screens/team_detail_screen.dart';
+import 'package:sales_bets/features/teams/presentation/screens/teams_screen.dart';
+import 'package:sales_bets/features/wallet/presentation/screens/wallet_screen.dart';
 
 // ── Navigator keys ──────────────────────────────────────────────────────────
 final rootNavigatorKey = GlobalKey<NavigatorState>(debugLabel: 'root');
@@ -67,7 +87,7 @@ GoRouter createRouter(Ref ref) {
         path: '/splash',
         name: RouteNames.splash,
         parentNavigatorKey: rootNavigatorKey,
-        builder: (context, state) => const _PlaceholderScreen('Splash'),
+        builder: (context, state) => const _SplashScreen(),
       ),
 
       // Onboarding
@@ -75,7 +95,7 @@ GoRouter createRouter(Ref ref) {
         path: '/onboarding',
         name: RouteNames.onboarding,
         parentNavigatorKey: rootNavigatorKey,
-        builder: (context, state) => const _PlaceholderScreen('Onboarding'),
+        builder: (context, state) => const OnboardingScreen(),
       ),
 
       // Auth routes (full-screen, no bottom nav)
@@ -105,16 +125,16 @@ GoRouter createRouter(Ref ref) {
         parentNavigatorKey: rootNavigatorKey,
         builder: (context, state) {
           final eventId = state.pathParameters['id']!;
-          return _PlaceholderScreen('Place Bet – $eventId');
+          return PlaceBetScreen(eventId: eventId);
         },
       ),
       GoRoute(
-        path: '/bet-confirm/:betId',
+        path: '/bet-confirm/:eventId',
         name: RouteNames.betConfirm,
         parentNavigatorKey: rootNavigatorKey,
         builder: (context, state) {
-          final betId = state.pathParameters['betId']!;
-          return _PlaceholderScreen('Bet Confirm – $betId');
+          final eventId = state.pathParameters['eventId']!;
+          return BetConfirmationScreen(eventId: eventId);
         },
       ),
       GoRoute(
@@ -123,7 +143,7 @@ GoRouter createRouter(Ref ref) {
         parentNavigatorKey: rootNavigatorKey,
         builder: (context, state) {
           final betId = state.pathParameters['betId']!;
-          return _PlaceholderScreen('Bet Result – $betId');
+          return BetResultScreen(betId: betId);
         },
       ),
       GoRoute(
@@ -132,44 +152,44 @@ GoRouter createRouter(Ref ref) {
         parentNavigatorKey: rootNavigatorKey,
         builder: (context, state) {
           final streamId = state.pathParameters['id']!;
-          return _PlaceholderScreen('Stream Viewer – $streamId');
+          return StreamViewerScreen(streamId: streamId);
         },
       ),
       GoRoute(
         path: '/edit-profile',
         name: RouteNames.editProfile,
         parentNavigatorKey: rootNavigatorKey,
-        builder: (context, state) => const _PlaceholderScreen('Edit Profile'),
+        builder: (context, state) => const EditProfileScreen(),
       ),
       GoRoute(
         path: '/wallet',
         name: RouteNames.wallet,
         parentNavigatorKey: rootNavigatorKey,
-        builder: (context, state) => const _PlaceholderScreen('Wallet'),
+        builder: (context, state) => const WalletScreen(),
       ),
       GoRoute(
         path: '/achievements',
         name: RouteNames.achievements,
         parentNavigatorKey: rootNavigatorKey,
-        builder: (context, state) => const _PlaceholderScreen('Achievements'),
+        builder: (context, state) => const AchievementsScreen(),
       ),
       GoRoute(
         path: '/my-bets',
         name: RouteNames.myBets,
         parentNavigatorKey: rootNavigatorKey,
-        builder: (context, state) => const _PlaceholderScreen('My Bets'),
+        builder: (context, state) => const MyBetsScreen(),
       ),
       GoRoute(
         path: '/notifications',
         name: RouteNames.notifications,
         parentNavigatorKey: rootNavigatorKey,
-        builder: (context, state) => const _PlaceholderScreen('Notifications'),
+        builder: (context, state) => const NotificationsScreen(),
       ),
       GoRoute(
         path: '/leaderboard',
         name: RouteNames.leaderboard,
         parentNavigatorKey: rootNavigatorKey,
-        builder: (context, state) => const _PlaceholderScreen('Leaderboard'),
+        builder: (context, state) => const LeaderboardScreen(),
       ),
 
       // ── Bottom navigation shell ─────────────────────────────────────────
@@ -186,8 +206,7 @@ GoRouter createRouter(Ref ref) {
               GoRoute(
                 path: '/home',
                 name: RouteNames.home,
-                builder: (context, state) =>
-                    const _PlaceholderScreen('Home'),
+                builder: (context, state) => const HomeScreen(),
               ),
             ],
           ),
@@ -199,15 +218,14 @@ GoRouter createRouter(Ref ref) {
               GoRoute(
                 path: '/events',
                 name: RouteNames.events,
-                builder: (context, state) =>
-                    const _PlaceholderScreen('Events'),
+                builder: (context, state) => const EventsListScreen(),
                 routes: [
                   GoRoute(
                     path: ':id',
                     name: RouteNames.eventDetail,
                     builder: (context, state) {
                       final eventId = state.pathParameters['id']!;
-                      return _PlaceholderScreen('Event Detail – $eventId');
+                      return EventDetailScreen(eventId: eventId);
                     },
                   ),
                 ],
@@ -222,8 +240,7 @@ GoRouter createRouter(Ref ref) {
               GoRoute(
                 path: '/streams',
                 name: RouteNames.streams,
-                builder: (context, state) =>
-                    const _PlaceholderScreen('Streams'),
+                builder: (context, state) => const StreamsListScreen(),
               ),
             ],
           ),
@@ -235,25 +252,22 @@ GoRouter createRouter(Ref ref) {
               GoRoute(
                 path: '/teams',
                 name: RouteNames.teams,
-                builder: (context, state) =>
-                    const _PlaceholderScreen('Teams'),
+                builder: (context, state) => const TeamsScreen(),
                 routes: [
                   GoRoute(
                     path: ':id',
                     name: RouteNames.teamDetail,
                     builder: (context, state) {
                       final teamId = state.pathParameters['id']!;
-                      return _PlaceholderScreen('Team Detail – $teamId');
+                      return TeamDetailScreen(teamId: teamId);
                     },
                     routes: [
                       GoRoute(
                         path: 'athlete/:athleteId',
                         name: RouteNames.athleteDetail,
                         builder: (context, state) {
-                          final athleteId =
-                              state.pathParameters['athleteId']!;
-                          return _PlaceholderScreen(
-                              'Athlete Detail – $athleteId');
+                          final athleteId = state.pathParameters['athleteId']!;
+                          return AthleteDetailScreen(athleteId: athleteId);
                         },
                       ),
                     ],
@@ -270,8 +284,7 @@ GoRouter createRouter(Ref ref) {
               GoRoute(
                 path: '/profile',
                 name: RouteNames.profile,
-                builder: (context, state) =>
-                    const _PlaceholderScreen('Profile'),
+                builder: (context, state) => const ProfileScreen(),
               ),
             ],
           ),
@@ -344,23 +357,85 @@ class ScaffoldWithBottomNav extends StatelessWidget {
   }
 }
 
-// ── Placeholder screen (replaced once feature screens are built) ────────────
+// ── Splash screen ───────────────────────────────────────────────────────────
 
-/// Temporary placeholder used during development so the router
-/// compiles before all feature screens exist.
-class _PlaceholderScreen extends StatelessWidget {
-  const _PlaceholderScreen(this.label);
+/// Splash screen shown briefly while Firebase initializes and auth state
+/// is determined. Auto-navigates to /login or /home after delay.
+class _SplashScreen extends ConsumerStatefulWidget {
+  const _SplashScreen();
 
-  final String label;
+  @override
+  ConsumerState<_SplashScreen> createState() => _SplashScreenState();
+}
+
+class _SplashScreenState extends ConsumerState<_SplashScreen> {
+  @override
+  void initState() {
+    super.initState();
+    _navigateAfterDelay();
+  }
+
+  Future<void> _navigateAfterDelay() async {
+    await Future.delayed(const Duration(seconds: 2));
+    if (!mounted) return;
+
+    final authState = ref.read(authStateProvider);
+    final isLoggedIn = authState.value != null;
+
+    if (isLoggedIn) {
+      context.go('/home');
+    } else {
+      context.go('/login');
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text(label)),
+      backgroundColor: AppColors.background,
       body: Center(
-        child: Text(
-          label,
-          style: Theme.of(context).textTheme.headlineMedium,
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            // App icon/logo
+            Container(
+              width: 100,
+              height: 100,
+              decoration: BoxDecoration(
+                color: AppColors.primary.withValues(alpha: 0.15),
+                borderRadius: BorderRadius.circular(24),
+              ),
+              child: const Icon(
+                Icons.emoji_events,
+                size: 56,
+                color: AppColors.primary,
+              ),
+            ),
+            const SizedBox(height: 24),
+            // App name
+            const Text(
+              'Sales Bets',
+              style: TextStyle(
+                color: AppColors.textPrimary,
+                fontSize: 32,
+                fontWeight: FontWeight.w800,
+                letterSpacing: -0.5,
+              ),
+            ),
+            const SizedBox(height: 8),
+            Text(
+              'No-loss business betting',
+              style: TextStyle(
+                color: AppColors.textSecondary,
+                fontSize: 16,
+              ),
+            ),
+            const SizedBox(height: 48),
+            const CircularProgressIndicator(
+              color: AppColors.primary,
+              strokeWidth: 3,
+            ),
+          ],
         ),
       ),
     );

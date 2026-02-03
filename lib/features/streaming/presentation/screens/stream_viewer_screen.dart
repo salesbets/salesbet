@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:sales_bets/core/theme/app_colors.dart';
 import 'package:sales_bets/core/theme/app_text_styles.dart';
+import 'package:sales_bets/features/auth/presentation/providers/auth_provider.dart';
 import 'package:sales_bets/features/streaming/presentation/providers/chat_provider.dart';
 import 'package:sales_bets/features/streaming/presentation/providers/stream_player_provider.dart';
 import 'package:sales_bets/features/streaming/presentation/providers/streams_provider.dart';
@@ -204,20 +205,11 @@ class _StreamViewerScreenState extends ConsumerState<StreamViewerScreen> {
                 ChatInputBar(
                   isSending: chatControllerState.isSending,
                   onSend: (text) {
-                    // Use the current user ID. Falls back gracefully if not set.
-                    String userId;
-                    String userName;
-                    String? userAvatarUrl;
-                    try {
-                      userId = ref.read(currentUserIdProvider);
-                      // Attempt to read user profile data from providers.
-                      userName = 'User';
-                      userAvatarUrl = null;
-                    } catch (_) {
-                      userId = 'anonymous';
-                      userName = 'Anonymous';
-                      userAvatarUrl = null;
-                    }
+                    // Use the current user ID. Falls back to anonymous if not logged in.
+                    final authUserId = ref.read(currentUserIdProvider);
+                    final userId = authUserId ?? 'anonymous';
+                    final userName = authUserId != null ? 'User' : 'Anonymous';
+                    const String? userAvatarUrl = null;
 
                     ref
                         .read(chatControllerProvider(widget.streamId)
