@@ -1,0 +1,82 @@
+name: sales_bets
+description: Sales Bets - FanDuel for business challenges. Bet on teams, win rewards, never lose.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: any
+  riverpod_annotation: any
+
+  # Navigation
+  go_router: any
+
+  # Firebase
+  firebase_core: any
+  firebase_auth: any
+  cloud_firestore: any
+  firebase_storage: any
+  firebase_messaging: any
+
+  # Google Sign-In
+  google_sign_in: any
+
+  # Video
+  video_player: any
+  chewie: any
+
+  # Animations
+  lottie: any
+  confetti: any
+  flutter_animate: any
+  shimmer: any
+
+  # UI
+  flutter_svg: any
+  cached_network_image: any
+  smooth_page_indicator: any
+  fl_chart: any
+  percent_indicator: any
+
+  # Utilities
+  intl: any
+  uuid: any
+  share_plus: any
+  url_launcher: any
+  package_info_plus: any
+  connectivity_plus: any
+  shared_preferences: any
+  image_picker: any
+  path_provider: any
+  timeago: any
+
+  # Models
+  freezed_annotation: any
+  json_annotation: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: any
+  riverpod_generator: any
+  freezed: any
+  json_serializable: any
+  riverpod_lint: any
+  mocktail: any
+  flutter_lints: any
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/animations/
+    - assets/fonts/
+    - assets/images/
+    - assets/icons/
+    - assets/videos/

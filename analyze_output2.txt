@@ -1,0 +1,618 @@
+Analyzing salesbets...                                          
+
+   info - Use relative imports for files in the 'lib' directory - lib\core\router\app_router.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\router\app_router.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\router\app_router.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\router\app_router.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\router\app_router.dart:8:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\router\app_router.dart:9:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\router\auth_guard.dart:3:8 - prefer_relative_imports
+   info - Unnecessary override - lib\core\router\auth_guard.dart:45:8 - unnecessary_overrides
+warning - Unused import: 'package:flutter/widgets.dart' - lib\core\services\share_service.dart:1:8 - unused_import
+   info - Use 'const' with the constructor to improve performance - lib\core\theme\app_theme.dart:268:20 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\core\theme\app_theme.dart:597:20 - prefer_const_constructors
+   info - Use relative imports for files in the 'lib' directory - lib\core\widgets\sb_app_bar.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\widgets\sb_app_bar.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\widgets\sb_app_bar.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\widgets\sb_avatar.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\widgets\sb_badge.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\widgets\sb_bottom_nav.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\widgets\sb_button.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\widgets\sb_card.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\widgets\sb_countdown_timer.dart:4:8 - prefer_relative_imports
+   info - Use 'const' with the constructor to improve performance - lib\core\widgets\sb_countdown_timer.dart:172:20 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\core\widgets\sb_countdown_timer.dart:293:20 - prefer_const_constructors
+   info - Use relative imports for files in the 'lib' directory - lib\core\widgets\sb_credit_display.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\widgets\sb_empty_state.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\widgets\sb_empty_state.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\widgets\sb_error_widget.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\widgets\sb_error_widget.dart:3:8 - prefer_relative_imports
+   info - Local variables should be final - lib\core\widgets\sb_gradient_container.dart:69:5 - prefer_final_locals
+   info - Use relative imports for files in the 'lib' directory - lib\core\widgets\sb_loading.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\widgets\sb_progress_bar.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\widgets\sb_section_header.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\core\widgets\sb_shimmer.dart:3:8 - prefer_relative_imports
+   info - Use 'const' with the constructor to improve performance - lib\core\widgets\sb_shimmer.dart:125:11 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\core\widgets\sb_shimmer.dart:126:20 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\core\widgets\sb_shimmer.dart:129:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\core\widgets\sb_shimmer.dart:135:17 - prefer_const_constructors
+   info - Use relative imports for files in the 'lib' directory - lib\core\widgets\sb_snackbar.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\data\datasources\achievement_remote_datasource.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\data\datasources\achievement_remote_datasource.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\data\datasources\achievement_remote_datasource.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\data\models\achievement_model.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\data\repositories\achievement_repository_impl.dart:1:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\data\repositories\achievement_repository_impl.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\data\repositories\achievement_repository_impl.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\domain\repositories\achievement_repository.dart:1:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\providers\achievements_provider.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\providers\achievements_provider.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\providers\achievements_provider.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\providers\achievements_provider.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\providers\achievements_provider.dart:6:8 - prefer_relative_imports
+   info - Unnecessary use of double quotes - lib\features\achievements\presentation\providers\achievements_provider.dart:124:21 - prefer_single_quotes
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\screens\achievements_screen.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\screens\achievements_screen.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\screens\achievements_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\screens\achievements_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\screens\achievements_screen.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\screens\achievements_screen.dart:8:8 - prefer_relative_imports
+warning - The member 'state' can only be used within 'package:riverpod/src/framework.dart' or a test - lib\features\achievements\presentation\screens\achievements_screen.dart:95:26 - invalid_use_of_visible_for_testing_member
+warning - The member 'state' can only be used within instance members of subclasses of 'AnyNotifier' - lib\features\achievements\presentation\screens\achievements_screen.dart:95:26 - invalid_use_of_protected_member
+warning - The member 'state' can only be used within 'package:riverpod/src/framework.dart' or a test - lib\features\achievements\presentation\screens\achievements_screen.dart:103:26 - invalid_use_of_visible_for_testing_member
+warning - The member 'state' can only be used within instance members of subclasses of 'AnyNotifier' - lib\features\achievements\presentation\screens\achievements_screen.dart:103:26 - invalid_use_of_protected_member
+warning - The member 'state' can only be used within 'package:riverpod/src/framework.dart' or a test - lib\features\achievements\presentation\screens\achievements_screen.dart:111:26 - invalid_use_of_visible_for_testing_member
+warning - The member 'state' can only be used within instance members of subclasses of 'AnyNotifier' - lib\features\achievements\presentation\screens\achievements_screen.dart:111:26 - invalid_use_of_protected_member
+warning - The member 'state' can only be used within 'package:riverpod/src/framework.dart' or a test - lib\features\achievements\presentation\screens\achievements_screen.dart:119:26 - invalid_use_of_visible_for_testing_member
+warning - The member 'state' can only be used within instance members of subclasses of 'AnyNotifier' - lib\features\achievements\presentation\screens\achievements_screen.dart:119:26 - invalid_use_of_protected_member
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\widgets\achievement_card.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\widgets\achievement_card.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\widgets\achievement_card.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\widgets\achievement_card.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\widgets\achievement_progress_ring.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\widgets\achievement_unlock_dialog.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\widgets\achievement_unlock_dialog.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\widgets\achievement_unlock_dialog.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\achievements\presentation\widgets\achievement_unlock_dialog.dart:7:8 - prefer_relative_imports
+   info - Use 'const' with the constructor to improve performance - lib\features\achievements\presentation\widgets\achievement_unlock_dialog.dart:230:36 - prefer_const_constructors
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\data\datasources\auth_remote_datasource.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\data\datasources\auth_remote_datasource.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\data\datasources\auth_remote_datasource.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\data\datasources\auth_remote_datasource.dart:7:8 - prefer_relative_imports
+  error - The method 'standard' isn't defined for the type 'GoogleSignIn' - lib\features\auth\data\datasources\auth_remote_datasource.dart:19:54 - undefined_method
+  error - The method 'signIn' isn't defined for the type 'GoogleSignIn' - lib\features\auth\data\datasources\auth_remote_datasource.dart:45:44 - undefined_method
+   info - Use 'const' with the constructor to improve performance - lib\features\auth\data\datasources\auth_remote_datasource.dart:47:13 - prefer_const_constructors
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\data\models\user_model.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\data\repositories\auth_repository_impl.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\data\repositories\auth_repository_impl.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\data\repositories\auth_repository_impl.dart:4:8 - prefer_relative_imports
+   info - Use 'const' with the constructor to improve performance - lib\features\auth\data\repositories\auth_repository_impl.dart:29:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\auth\data\repositories\auth_repository_impl.dart:45:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\auth\data\repositories\auth_repository_impl.dart:65:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\auth\data\repositories\auth_repository_impl.dart:77:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\auth\data\repositories\auth_repository_impl.dart:93:13 - prefer_const_constructors
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\domain\repositories\auth_repository.dart:1:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\providers\auth_controller.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\providers\auth_controller.dart:5:8 - prefer_relative_imports
+warning - Unused import: 'package:sales_bets/features/auth/domain/entities/app_user.dart' - lib\features\auth\presentation\providers\auth_controller.dart:5:8 - unused_import
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\providers\auth_controller.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\providers\auth_provider.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\providers\auth_provider.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\providers\auth_provider.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\providers\auth_provider.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\screens\forgot_password_screen.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\screens\forgot_password_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\screens\forgot_password_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\screens\forgot_password_screen.dart:7:8 - prefer_relative_imports
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\presentation\screens\forgot_password_screen.dart:138:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\presentation\screens\forgot_password_screen.dart:147:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\presentation\screens\forgot_password_screen.dart:214:44 - deprecated_member_use
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\screens\login_screen.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\screens\login_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\screens\login_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\screens\login_screen.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\screens\login_screen.dart:8:8 - prefer_relative_imports
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\presentation\screens\login_screen.dart:142:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\presentation\screens\login_screen.dart:244:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\presentation\screens\login_screen.dart:253:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\presentation\screens\login_screen.dart:260:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\presentation\screens\login_screen.dart:283:55 - deprecated_member_use
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\screens\register_screen.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\screens\register_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\screens\register_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\screens\register_screen.dart:7:8 - prefer_relative_imports
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\presentation\screens\register_screen.dart:179:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\presentation\screens\register_screen.dart:318:55 - deprecated_member_use
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\widgets\auth_form_field.dart:2:8 - prefer_relative_imports
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\presentation\widgets\auth_form_field.dart:63:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\presentation\widgets\auth_form_field.dart:66:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\presentation\widgets\auth_form_field.dart:69:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\presentation\widgets\auth_form_field.dart:78:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\presentation\widgets\auth_form_field.dart:85:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\presentation\widgets\auth_form_field.dart:115:40 - deprecated_member_use
+   info - Use relative imports for files in the 'lib' directory - lib\features\auth\presentation\widgets\social_login_button.dart:2:8 - prefer_relative_imports
+   info - Unnecessary use of multiple underscores - lib\features\auth\presentation\widgets\social_login_button.dart:44:31 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\auth\presentation\widgets\social_login_button.dart:44:35 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\presentation\widgets\social_login_button.dart:66:40 - deprecated_member_use
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\data\datasources\bet_remote_datasource.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\data\datasources\bet_remote_datasource.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\data\datasources\bet_remote_datasource.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\data\datasources\bet_remote_datasource.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\data\models\bet_model.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\data\repositories\bet_repository_impl.dart:1:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\data\repositories\bet_repository_impl.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\data\repositories\bet_repository_impl.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\domain\repositories\bet_repository.dart:1:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\providers\bet_placement_controller.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\providers\bet_placement_controller.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\providers\bet_placement_controller.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\providers\bet_placement_controller.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\providers\bet_placement_controller.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\providers\betting_provider.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\providers\betting_provider.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\providers\betting_provider.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\providers\betting_provider.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\bet_confirmation_screen.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\bet_confirmation_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\bet_confirmation_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\bet_confirmation_screen.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\bet_confirmation_screen.dart:8:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\bet_confirmation_screen.dart:9:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\bet_confirmation_screen.dart:10:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\bet_result_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\bet_result_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\bet_result_screen.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\bet_result_screen.dart:8:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\bet_result_screen.dart:9:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\bet_result_screen.dart:10:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\bet_result_screen.dart:11:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\my_bets_screen.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\my_bets_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\my_bets_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\my_bets_screen.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\my_bets_screen.dart:8:8 - prefer_relative_imports
+   info - Use 'const' with the constructor to improve performance - lib\features\betting\presentation\screens\my_bets_screen.dart:67:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\betting\presentation\screens\my_bets_screen.dart:68:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\betting\presentation\screens\my_bets_screen.dart:70:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\betting\presentation\screens\my_bets_screen.dart:71:19 - prefer_const_constructors
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\place_bet_screen.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\place_bet_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\place_bet_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\place_bet_screen.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\place_bet_screen.dart:8:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\place_bet_screen.dart:9:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\place_bet_screen.dart:10:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\place_bet_screen.dart:11:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\place_bet_screen.dart:12:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\screens\place_bet_screen.dart:13:8 - prefer_relative_imports
+   info - Use 'const' with the constructor to improve performance - lib\features\betting\presentation\screens\place_bet_screen.dart:301:14 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\betting\presentation\screens\place_bet_screen.dart:311:11 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\betting\presentation\screens\place_bet_screen.dart:320:15 - prefer_const_constructors
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\widgets\bet_amount_selector.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\widgets\bet_amount_selector.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\widgets\bet_amount_selector.dart:4:8 - prefer_relative_imports
+   info - Use 'const' with the constructor to improve performance - lib\features\betting\presentation\widgets\bet_amount_selector.dart:139:15 - prefer_const_constructors
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\widgets\bet_card.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\widgets\bet_card.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\widgets\bet_card.dart:6:8 - prefer_relative_imports
+   info - Use 'const' with the constructor to improve performance - lib\features\betting\presentation\widgets\bet_card.dart:248:16 - prefer_const_constructors
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\widgets\bet_slip_widget.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\widgets\bet_slip_widget.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\widgets\no_loss_indicator.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\widgets\odds_display.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\widgets\payout_calculator.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\widgets\payout_calculator.dart:3:8 - prefer_relative_imports
+   info - Use 'const' with the constructor to improve performance - lib\features\betting\presentation\widgets\payout_calculator.dart:102:20 - prefer_const_constructors
+   info - Use relative imports for files in the 'lib' directory - lib\features\betting\presentation\widgets\win_animation_overlay.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\data\datasources\event_remote_datasource.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\data\datasources\event_remote_datasource.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\data\datasources\event_remote_datasource.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\data\models\event_model.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\data\models\event_model.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\data\repositories\event_repository_impl.dart:1:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\data\repositories\event_repository_impl.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\data\repositories\event_repository_impl.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\domain\entities\event.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\domain\repositories\event_repository.dart:1:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\providers\events_provider.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\providers\events_provider.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\providers\events_provider.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\providers\events_provider.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\providers\events_provider.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\screens\event_detail_screen.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\screens\event_detail_screen.dart:8:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\screens\event_detail_screen.dart:9:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\screens\event_detail_screen.dart:10:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\screens\event_detail_screen.dart:11:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\screens\event_detail_screen.dart:12:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\screens\event_detail_screen.dart:13:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\screens\event_detail_screen.dart:14:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\screens\events_list_screen.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\screens\events_list_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\screens\events_list_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\screens\events_list_screen.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\screens\events_list_screen.dart:8:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\screens\events_list_screen.dart:9:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\screens\events_list_screen.dart:10:8 - prefer_relative_imports
+   info - Use 'const' with the constructor to improve performance - lib\features\events\presentation\screens\events_list_screen.dart:27:12 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\events\presentation\screens\events_list_screen.dart:33:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\events\presentation\screens\events_list_screen.dart:176:31 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\events\presentation\screens\events_list_screen.dart:178:35 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\events\presentation\screens\events_list_screen.dart:180:27 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\events\presentation\screens\events_list_screen.dart:182:27 - prefer_const_constructors
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\widgets\event_card.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\widgets\event_card.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\widgets\event_card.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\widgets\event_card.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\widgets\event_card.dart:8:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\widgets\event_card.dart:9:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\widgets\event_countdown.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\widgets\event_filter_bar.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\widgets\event_filter_bar.dart:4:8 - prefer_relative_imports
+   info - Unnecessary use of multiple underscores - lib\features\events\presentation\widgets\event_filter_bar.dart:25:31 - unnecessary_underscores
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\widgets\event_participants_list.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\widgets\event_participants_list.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\widgets\event_participants_list.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\events\presentation\widgets\event_status_chip.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\providers\home_provider.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\providers\home_provider.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\providers\home_provider.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\providers\home_provider.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\providers\home_provider.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\screens\home_screen.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\screens\home_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\screens\home_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\screens\home_screen.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\screens\home_screen.dart:8:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\screens\home_screen.dart:9:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\screens\home_screen.dart:10:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\screens\home_screen.dart:11:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\screens\home_screen.dart:12:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\screens\home_screen.dart:13:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\screens\home_screen.dart:14:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\screens\home_screen.dart:15:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\widgets\credit_summary_card.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\widgets\credit_summary_card.dart:4:8 - prefer_relative_imports
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\widgets\credit_summary_card.dart:139:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\widgets\credit_summary_card.dart:142:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\widgets\credit_summary_card.dart:148:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\widgets\credit_summary_card.dart:150:28 - prefer_const_constructors
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\widgets\featured_event_carousel.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\widgets\featured_event_carousel.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\widgets\featured_event_carousel.dart:8:8 - prefer_relative_imports
+   info - Unnecessary use of multiple underscores - lib\features\home\presentation\widgets\featured_event_carousel.dart:181:34 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\home\presentation\widgets\featured_event_carousel.dart:194:34 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\home\presentation\widgets\featured_event_carousel.dart:194:38 - unnecessary_underscores
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\widgets\live_now_banner.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\widgets\live_now_banner.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\widgets\live_now_banner.dart:4:8 - prefer_relative_imports
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\widgets\live_now_banner.dart:36:15 - prefer_const_constructors
+   info - Unnecessary use of multiple underscores - lib\features\home\presentation\widgets\live_now_banner.dart:54:37 - unnecessary_underscores
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\widgets\quick_bet_card.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\widgets\quick_bet_card.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\widgets\quick_bet_card.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\widgets\quick_bet_card.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\widgets\quick_bet_card.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\widgets\trending_teams_section.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\widgets\trending_teams_section.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\home\presentation\widgets\trending_teams_section.dart:5:8 - prefer_relative_imports
+   info - Unnecessary use of multiple underscores - lib\features\home\presentation\widgets\trending_teams_section.dart:37:31 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\home\presentation\widgets\trending_teams_section.dart:114:40 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\home\presentation\widgets\trending_teams_section.dart:122:40 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\home\presentation\widgets\trending_teams_section.dart:122:44 - unnecessary_underscores
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\data\datasources\notification_remote_datasource.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\data\datasources\notification_remote_datasource.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\data\datasources\notification_remote_datasource.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\data\models\notification_model.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\data\repositories\notification_repository_impl.dart:1:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\data\repositories\notification_repository_impl.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\data\repositories\notification_repository_impl.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\domain\repositories\notification_repository.dart:1:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\presentation\providers\notifications_provider.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\presentation\providers\notifications_provider.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\presentation\providers\notifications_provider.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\presentation\providers\notifications_provider.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\presentation\providers\notifications_provider.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\presentation\screens\notifications_screen.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\presentation\screens\notifications_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\presentation\screens\notifications_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\presentation\screens\notifications_screen.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\presentation\screens\notifications_screen.dart:8:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\presentation\screens\notifications_screen.dart:9:8 - prefer_relative_imports
+   info - Unnecessary use of multiple underscores - lib\features\notifications\presentation\screens\notifications_screen.dart:68:35 - unnecessary_underscores
+   info - Use 'const' with the constructor to improve performance - lib\features\notifications\presentation\screens\notifications_screen.dart:169:27 - prefer_const_constructors
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\presentation\widgets\notification_badge_icon.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\presentation\widgets\notification_badge_icon.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\presentation\widgets\notification_badge_icon.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\presentation\widgets\notification_tile.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\notifications\presentation\widgets\notification_tile.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\onboarding\presentation\screens\onboarding_screen.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\onboarding\presentation\screens\onboarding_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\onboarding\presentation\screens\onboarding_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\onboarding\presentation\screens\onboarding_screen.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\onboarding\presentation\screens\onboarding_screen.dart:8:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\onboarding\presentation\screens\onboarding_screen.dart:9:8 - prefer_relative_imports
+warning - The member 'state' can only be used within 'package:riverpod/src/framework.dart' or a test - lib\features\onboarding\presentation\screens\onboarding_screen.dart:49:47 - invalid_use_of_visible_for_testing_member
+warning - The member 'state' can only be used within instance members of subclasses of 'AnyNotifier' - lib\features\onboarding\presentation\screens\onboarding_screen.dart:49:47 - invalid_use_of_protected_member
+   info - Use relative imports for files in the 'lib' directory - lib\features\onboarding\presentation\widgets\onboarding_dots.dart:2:8 - prefer_relative_imports
+   info - Use 'const' with the constructor to improve performance - lib\features\onboarding\presentation\widgets\onboarding_dots.dart:27:15 - prefer_const_constructors
+   info - Use relative imports for files in the 'lib' directory - lib\features\onboarding\presentation\widgets\onboarding_page.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\onboarding\presentation\widgets\onboarding_page.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\data\datasources\profile_remote_datasource.dart:5:8 - prefer_relative_imports
+   info - The import of 'package:sales_bets/features/auth/data/models/user_model.dart' is unnecessary because all of the used elements are also provided by the import of 'package:sales_bets/features/profile/data/models/profile_model.dart' - lib\features\profile\data\datasources\profile_remote_datasource.dart:6:8 - unnecessary_import
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\data\datasources\profile_remote_datasource.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\data\datasources\profile_remote_datasource.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\data\datasources\profile_remote_datasource.dart:8:8 - prefer_relative_imports
+   info - Dangling library doc comment - lib\features\profile\data\models\profile_model.dart:1:1 - dangling_library_doc_comments
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\data\repositories\profile_repository_impl.dart:1:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\data\repositories\profile_repository_impl.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\data\repositories\profile_repository_impl.dart:3:8 - prefer_relative_imports
+   info - Dangling library doc comment - lib\features\profile\domain\entities\user_profile.dart:1:1 - dangling_library_doc_comments
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\domain\entities\user_profile.dart:13:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\domain\repositories\profile_repository.dart:1:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\providers\profile_provider.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\providers\profile_provider.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\providers\profile_provider.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\providers\profile_provider.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\providers\profile_provider.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\edit_profile_screen.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\edit_profile_screen.dart:8:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\edit_profile_screen.dart:9:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\edit_profile_screen.dart:10:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\edit_profile_screen.dart:11:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\edit_profile_screen.dart:12:8 - prefer_relative_imports
+warning - Unused import: 'package:sales_bets/features/profile/domain/entities/user_profile.dart' - lib\features\profile\presentation\screens\edit_profile_screen.dart:12:8 - unused_import
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\edit_profile_screen.dart:13:8 - prefer_relative_imports
+   info - Unnecessary use of multiple underscores - lib\features\profile\presentation\screens\edit_profile_screen.dart:302:27 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\profile\presentation\screens\edit_profile_screen.dart:302:31 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\profile\presentation\screens\edit_profile_screen.dart:314:26 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\profile\presentation\screens\edit_profile_screen.dart:315:26 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\profile\presentation\screens\edit_profile_screen.dart:315:30 - unnecessary_underscores
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\profile_screen.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\profile_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\profile_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\profile_screen.dart:7:8 - prefer_relative_imports
+warning - Unused import: 'package:sales_bets/core/theme/app_text_styles.dart' - lib\features\profile\presentation\screens\profile_screen.dart:7:8 - unused_import
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\profile_screen.dart:8:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\profile_screen.dart:9:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\profile_screen.dart:10:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\profile_screen.dart:11:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\profile_screen.dart:12:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\profile_screen.dart:13:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\profile_screen.dart:14:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\profile_screen.dart:15:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\screens\profile_screen.dart:16:8 - prefer_relative_imports
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor or activeTrackColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib\features\profile\presentation\screens\profile_screen.dart:119:21 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\features\profile\presentation\screens\profile_screen.dart:231:18 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\profile\presentation\screens\profile_screen.dart:244:13 - prefer_const_constructors
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\widgets\profile_header.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\widgets\profile_header.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\widgets\profile_menu_section.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\profile\presentation\widgets\stats_grid.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\data\datasources\chat_remote_datasource.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\data\datasources\chat_remote_datasource.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\data\datasources\stream_remote_datasource.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\data\datasources\stream_remote_datasource.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\data\models\chat_message_model.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\data\models\stream_model.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\data\repositories\chat_repository_impl.dart:1:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\data\repositories\chat_repository_impl.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\data\repositories\chat_repository_impl.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\data\repositories\stream_repository_impl.dart:1:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\data\repositories\stream_repository_impl.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\data\repositories\stream_repository_impl.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\domain\repositories\chat_repository.dart:1:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\domain\repositories\stream_repository.dart:1:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\providers\chat_provider.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\providers\chat_provider.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\providers\chat_provider.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\providers\chat_provider.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\providers\chat_provider.dart:7:8 - prefer_relative_imports
+  error - Classes can only extend other classes - lib\features\streaming\presentation\providers\chat_provider.dart:57:30 - extends_non_class
+warning - The method doesn't override an inherited method - lib\features\streaming\presentation\providers\chat_provider.dart:62:23 - override_on_non_overriding_member
+  error - Undefined name 'ref' - lib\features\streaming\presentation\providers\chat_provider.dart:64:19 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\chat_provider.dart:82:5 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\chat_provider.dart:82:13 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\chat_provider.dart:92:7 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\chat_provider.dart:92:15 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\chat_provider.dart:94:7 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\chat_provider.dart:94:15 - undefined_identifier
+  error - 'ChatController' doesn't conform to the bound 'Notifier<ChatControllerState>' of the type parameter 'NotifierT' - lib\features\streaming\presentation\providers\chat_provider.dart:105:56 - type_argument_not_matching_bounds
+  error - The argument type 'ChatController Function()' can't be assigned to the parameter type 'ChatController Function(String)'.  - lib\features\streaming\presentation\providers\chat_provider.dart:106:34 - argument_type_not_assignable
+  error - Classes can only extend other classes - lib\features\streaming\presentation\providers\stream_player_provider.dart:34:36 - extends_non_class
+warning - The method doesn't override an inherited method - lib\features\streaming\presentation\providers\stream_player_provider.dart:36:21 - override_on_non_overriding_member
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:40:5 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:40:13 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:45:5 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:45:13 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:50:5 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:50:13 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:50:40 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:55:5 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:55:13 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:55:44 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:60:5 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:60:13 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:60:43 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:65:5 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:65:13 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:70:5 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:70:13 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:75:5 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:75:13 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:80:5 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:80:13 - undefined_identifier
+  error - Undefined name 'state' - lib\features\streaming\presentation\providers\stream_player_provider.dart:85:5 - undefined_identifier
+  error - 'StreamPlayerNotifier' doesn't conform to the bound 'Notifier<StreamPlayerState>' of the type parameter 'NotifierT' - lib\features\streaming\presentation\providers\stream_player_provider.dart:93:5 - type_argument_not_matching_bounds
+  error - The argument type 'StreamPlayerNotifier Function()' can't be assigned to the parameter type 'StreamPlayerNotifier Function(String)'.  - lib\features\streaming\presentation\providers\stream_player_provider.dart:93:54 - argument_type_not_assignable
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\providers\streams_provider.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\providers\streams_provider.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\providers\streams_provider.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\providers\streams_provider.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\screens\stream_viewer_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\screens\stream_viewer_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\screens\stream_viewer_screen.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\screens\stream_viewer_screen.dart:8:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\screens\stream_viewer_screen.dart:9:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\screens\stream_viewer_screen.dart:10:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\screens\stream_viewer_screen.dart:11:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\screens\stream_viewer_screen.dart:12:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\screens\stream_viewer_screen.dart:13:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\screens\stream_viewer_screen.dart:14:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\screens\stream_viewer_screen.dart:15:8 - prefer_relative_imports
+   info - Unnecessary use of multiple underscores - lib\features\streaming\presentation\screens\stream_viewer_screen.dart:195:38 - unnecessary_underscores
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\screens\streams_list_screen.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\screens\streams_list_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\screens\streams_list_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\screens\streams_list_screen.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\screens\streams_list_screen.dart:8:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\screens\streams_list_screen.dart:9:8 - prefer_relative_imports
+   info - Unnecessary use of multiple underscores - lib\features\streaming\presentation\screens\streams_list_screen.dart:94:45 - unnecessary_underscores
+   info - Use 'const' with the constructor to improve performance - lib\features\streaming\presentation\screens\streams_list_screen.dart:122:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\streaming\presentation\screens\streams_list_screen.dart:124:24 - prefer_const_constructors
+   info - Unnecessary use of multiple underscores - lib\features\streaming\presentation\screens\streams_list_screen.dart:155:43 - unnecessary_underscores
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\widgets\chat_input_bar.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\widgets\chat_input_bar.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\widgets\chat_message_bubble.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\widgets\chat_message_bubble.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\widgets\chat_overlay.dart:2:8 - prefer_relative_imports
+warning - Unused import: 'package:sales_bets/core/theme/app_colors.dart' - lib\features\streaming\presentation\widgets\chat_overlay.dart:2:8 - unused_import
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\widgets\chat_overlay.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\widgets\chat_overlay.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\widgets\stream_card.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\widgets\stream_card.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\widgets\stream_card.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\widgets\stream_card.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\widgets\stream_share_button.dart:2:8 - prefer_relative_imports
+   info - 'Share' is deprecated and shouldn't be used. Use SharePlus instead - lib\features\streaming\presentation\widgets\stream_share_button.dart:75:11 - deprecated_member_use
+   info - 'share' is deprecated and shouldn't be used. Use SharePlus.instance.share() instead - lib\features\streaming\presentation\widgets\stream_share_button.dart:75:17 - deprecated_member_use
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\widgets\video_player_widget.dart:3:8 - prefer_relative_imports
+   info - Use 'const' with the constructor to improve performance - lib\features\streaming\presentation\widgets\video_player_widget.dart:121:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\streaming\presentation\widgets\video_player_widget.dart:123:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\streaming\presentation\widgets\video_player_widget.dart:132:28 - prefer_const_constructors
+   info - Use relative imports for files in the 'lib' directory - lib\features\streaming\presentation\widgets\viewer_count_badge.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\data\datasources\team_remote_datasource.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\data\datasources\team_remote_datasource.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\data\datasources\team_remote_datasource.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\data\models\athlete_model.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\data\models\team_model.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\data\repositories\team_repository_impl.dart:1:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\data\repositories\team_repository_impl.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\data\repositories\team_repository_impl.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\data\repositories\team_repository_impl.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\domain\repositories\team_repository.dart:1:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\domain\repositories\team_repository.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\providers\follow_provider.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\providers\follow_provider.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\providers\follow_provider.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\providers\leaderboard_provider.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\providers\leaderboard_provider.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\providers\teams_provider.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\providers\teams_provider.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\providers\teams_provider.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\providers\teams_provider.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\providers\teams_provider.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\athlete_detail_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\athlete_detail_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\athlete_detail_screen.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\athlete_detail_screen.dart:8:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\athlete_detail_screen.dart:9:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\athlete_detail_screen.dart:10:8 - prefer_relative_imports
+   info - Unnecessary use of multiple underscores - lib\features\teams\presentation\screens\athlete_detail_screen.dart:85:36 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\teams\presentation\screens\athlete_detail_screen.dart:93:36 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\teams\presentation\screens\athlete_detail_screen.dart:93:40 - unnecessary_underscores
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\leaderboard_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\leaderboard_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\leaderboard_screen.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\leaderboard_screen.dart:8:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\leaderboard_screen.dart:9:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\leaderboard_screen.dart:10:8 - prefer_relative_imports
+warning - The member 'state' can only be used within 'package:riverpod/src/framework.dart' or a test - lib\features\teams\presentation\screens\leaderboard_screen.dart:54:60 - invalid_use_of_visible_for_testing_member
+warning - The member 'state' can only be used within instance members of subclasses of 'AnyNotifier' - lib\features\teams\presentation\screens\leaderboard_screen.dart:54:60 - invalid_use_of_protected_member
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\team_detail_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\team_detail_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\team_detail_screen.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\team_detail_screen.dart:8:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\team_detail_screen.dart:9:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\team_detail_screen.dart:10:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\team_detail_screen.dart:11:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\team_detail_screen.dart:12:8 - prefer_relative_imports
+   info - Use 'const' with the constructor to improve performance - lib\features\teams\presentation\screens\team_detail_screen.dart:250:17 - prefer_const_constructors
+   info - Unnecessary use of multiple underscores - lib\features\teams\presentation\screens\team_detail_screen.dart:356:22 - unnecessary_underscores
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\teams_screen.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\teams_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\teams_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\teams_screen.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\teams_screen.dart:8:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\teams_screen.dart:9:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\screens\teams_screen.dart:10:8 - prefer_relative_imports
+   info - Unnecessary use of multiple underscores - lib\features\teams\presentation\screens\teams_screen.dart:147:37 - unnecessary_underscores
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\widgets\athlete_card.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\widgets\athlete_card.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\widgets\athlete_card.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\widgets\follow_button.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\widgets\follow_button.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\widgets\leaderboard_row.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\widgets\leaderboard_row.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\widgets\leaderboard_row.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\widgets\team_card.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\widgets\team_card.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\widgets\team_card.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\widgets\team_card.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\widgets\team_stats_chart.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\widgets\team_stats_chart.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\teams\presentation\widgets\team_stats_chart.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\data\datasources\wallet_remote_datasource.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\data\datasources\wallet_remote_datasource.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\data\datasources\wallet_remote_datasource.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\data\models\transaction_model.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\data\repositories\wallet_repository_impl.dart:1:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\data\repositories\wallet_repository_impl.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\data\repositories\wallet_repository_impl.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\domain\repositories\wallet_repository.dart:1:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\providers\transactions_provider.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\providers\transactions_provider.dart:3:8 - prefer_relative_imports
+   info - Unnecessary use of double quotes - lib\features\wallet\presentation\providers\transactions_provider.dart:11:21 - prefer_single_quotes
+   info - Unnecessary use of double quotes - lib\features\wallet\presentation\providers\transactions_provider.dart:25:21 - prefer_single_quotes
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\providers\wallet_provider.dart:2:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\providers\wallet_provider.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\providers\wallet_provider.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\providers\wallet_provider.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\providers\wallet_provider.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\screens\wallet_screen.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\screens\wallet_screen.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\screens\wallet_screen.dart:5:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\screens\wallet_screen.dart:6:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\screens\wallet_screen.dart:7:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\screens\wallet_screen.dart:8:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\screens\wallet_screen.dart:9:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\screens\wallet_screen.dart:10:8 - prefer_relative_imports
+   info - Use 'const' with the constructor to improve performance - lib\features\wallet\presentation\screens\wallet_screen.dart:59:32 - prefer_const_constructors
+   info - Unnecessary use of multiple underscores - lib\features\wallet\presentation\screens\wallet_screen.dart:60:28 - unnecessary_underscores
+   info - Use 'const' with the constructor to improve performance - lib\features\wallet\presentation\screens\wallet_screen.dart:60:35 - prefer_const_constructors
+warning - The member 'state' can only be used within 'package:riverpod/src/framework.dart' or a test - lib\features\wallet\presentation\screens\wallet_screen.dart:78:28 - invalid_use_of_visible_for_testing_member
+warning - The member 'state' can only be used within instance members of subclasses of 'AnyNotifier' - lib\features\wallet\presentation\screens\wallet_screen.dart:78:28 - invalid_use_of_protected_member
+warning - The member 'state' can only be used within 'package:riverpod/src/framework.dart' or a test - lib\features\wallet\presentation\screens\wallet_screen.dart:86:28 - invalid_use_of_visible_for_testing_member
+warning - The member 'state' can only be used within instance members of subclasses of 'AnyNotifier' - lib\features\wallet\presentation\screens\wallet_screen.dart:86:28 - invalid_use_of_protected_member
+warning - The member 'state' can only be used within 'package:riverpod/src/framework.dart' or a test - lib\features\wallet\presentation\screens\wallet_screen.dart:94:28 - invalid_use_of_visible_for_testing_member
+warning - The member 'state' can only be used within instance members of subclasses of 'AnyNotifier' - lib\features\wallet\presentation\screens\wallet_screen.dart:94:28 - invalid_use_of_protected_member
+warning - The member 'state' can only be used within 'package:riverpod/src/framework.dart' or a test - lib\features\wallet\presentation\screens\wallet_screen.dart:102:28 - invalid_use_of_visible_for_testing_member
+warning - The member 'state' can only be used within instance members of subclasses of 'AnyNotifier' - lib\features\wallet\presentation\screens\wallet_screen.dart:102:28 - invalid_use_of_protected_member
+warning - The member 'state' can only be used within 'package:riverpod/src/framework.dart' or a test - lib\features\wallet\presentation\screens\wallet_screen.dart:110:28 - invalid_use_of_visible_for_testing_member
+warning - The member 'state' can only be used within instance members of subclasses of 'AnyNotifier' - lib\features\wallet\presentation\screens\wallet_screen.dart:110:28 - invalid_use_of_protected_member
+   info - Use 'const' with the constructor to improve performance - lib\features\wallet\presentation\screens\wallet_screen.dart:119:11 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\wallet\presentation\screens\wallet_screen.dart:120:20 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\wallet\presentation\screens\wallet_screen.dart:122:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\wallet\presentation\screens\wallet_screen.dart:173:23 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\wallet\presentation\screens\wallet_screen.dart:260:27 - prefer_const_constructors
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\widgets\balance_card.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\widgets\balance_card.dart:4:8 - prefer_relative_imports
+   info - Use 'const' with the constructor to improve performance - lib\features\wallet\presentation\widgets\balance_card.dart:119:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\wallet\presentation\widgets\balance_card.dart:122:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\wallet\presentation\widgets\balance_card.dart:128:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\wallet\presentation\widgets\balance_card.dart:130:28 - prefer_const_constructors
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\widgets\credit_animation.dart:3:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\widgets\transaction_tile.dart:4:8 - prefer_relative_imports
+   info - Use relative imports for files in the 'lib' directory - lib\features\wallet\presentation\widgets\transaction_tile.dart:5:8 - prefer_relative_imports
+   info - Dangling library doc comment - scripts\seed_data.dart:1:1 - dangling_library_doc_comments
+

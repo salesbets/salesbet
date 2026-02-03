@@ -1,0 +1,36 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // User profile photos
+    match /users/{userId}/avatar/{fileName} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null
+                   && request.auth.uid == userId
+                   && request.resource.size < 5 * 1024 * 1024
+                   && request.resource.contentType.matches('image/.*');
+    }
+
+    // Team and athlete images (read-only for clients)
+    match /teams/{path=**} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    match /athletes/{path=**} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    // Stream thumbnails (read-only for clients)
+    match /streams/{path=**} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    // Default: deny all
+    match /{allPaths=**} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+  }
+}
